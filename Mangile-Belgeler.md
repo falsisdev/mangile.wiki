@@ -1,4 +1,4 @@
-# Mangile Belgeler
+# Giriş
 Mangile; Front-End ve Back-End teknolojilerini aynı anda kullanan, Kullanıcı Arayüzü ve Arkaplan sistemlerine önem veren, dinamik, hızlı ve tamamıyla Türkçe bir manga okuma web sitesidir. Aşağıda kullanılan tüm teknolojiler ve bu teknolojilerin ne amaçlı kullanıldığı belirtilmiştir.
 
 1. Vuejs ve alt teknolojileri
