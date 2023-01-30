@@ -1,1 +1,0 @@
-Mangile belgelere hoşgeldiniz. Daha fazlası için yan menüyü kullanabilirsiniz.
