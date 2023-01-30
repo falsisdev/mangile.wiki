@@ -1,1 +1,1 @@
-Mangile belgelere hoşgeldiniz. Daha fazası için yan menüyü kullanabilirsiniz.
+Mangile belgelere hoşgeldiniz. Daha fazlası için yan menüyü kullanabilirsiniz.
